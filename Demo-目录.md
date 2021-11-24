@@ -183,7 +183,8 @@ local.properties
 Toast框架
 
 62、WebViewApp
-单进程使用 WebView
+单进程使用 WebView，并且用 Gradle 脚本动态修改 AndroidManifest.xml 文件
+兼容 Android 12下给 安装的主 Activity 增加 android:exported="false" 属性
 
 
 
