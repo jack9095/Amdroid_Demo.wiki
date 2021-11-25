@@ -180,7 +180,7 @@ local.properties
 算法
 
 61、ToastUtil
-Toast框架
+Toast框架，便捷获取资源文件的扩展类
 
 62、WebViewApp
 单进程使用 WebView，并且用 Gradle 脚本动态修改 AndroidManifest.xml 文件
