@@ -186,7 +186,8 @@ Toast框架，便捷获取资源文件的扩展类
 单进程使用 WebView，并且用 Gradle 脚本动态修改 AndroidManifest.xml 文件
 兼容 Android 12下给 安装的主 Activity 增加 android:exported="false" 属性
 
-
+63、Hook
+安卓常用稳定性高的 java 层hook 反射加动态代理
 
 
 
