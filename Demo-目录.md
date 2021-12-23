@@ -116,7 +116,7 @@ compose 的使用
 广播的使用
 
 40、 H5Project
-安卓原生和H5的交互项目
+安卓原生和H5的交互项目  有dimen 从1到100
 
 41、 AnnotationAndEventBusDemo
 编译时注解及自定义 EventBus 的简单demo
